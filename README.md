@@ -14,4 +14,8 @@ Developed a responsive civic service dashboard with request lifecycle management
 ## Interview topics
 State transitions, event histories, safe DOM rendering, form validation, local storage and how a real backend would enforce authorization and privacy.
 
-Deployment verification pending; independent browser tests pending.
+## Deployment
+- Production: https://civicconnect-sooty-nine.vercel.app/
+- Source: https://github.com/Darshan-88/civicconnect
+
+Vercel confirmed production READY with an assigned production alias. Developer footer links verified in committed source. Independent public HTTP, browser interaction and responsive layout tests remain pending.
